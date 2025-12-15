@@ -4,9 +4,9 @@ It pPlugs into the Altera Cyclone IV ["DE0-Nano" board from Terasic](https://www
 
 It uses the Texas Instruments [TXS0108EPWR](https://www.ti.com/lit/gpn/txs0108e) Eight-bit bidirectional voltage-level shifter for open-drain and push-pull applications.
 
-Image
+![JLCPCB render](images/JLCPCB_render_20251215_small.png)
 
-Schematic
+[Schematic](images/schematic.pdf)
 
 ## Setup
 
@@ -18,14 +18,16 @@ Schematic
 * A 4.7k pulldown resistor for OE is selectable by jumper. OE needs to be logic high for the logic level converters to operate.
 * 4 bits of the level converter were unused by on th GPIO, they are available from the headers.
 
-### Pinout.
+### Pinout
 
 ## Notes / TODO
 
 * The PCB ground fill isn't perfect
 
-* Next time, use the JLPCD DFM rules checker on their website
+* Next time, use the JLCPCB DFM rules checker on their website
   * warnings about thin line width for lots of the text for the silkscreen.
+    * Text width was 0.1mm, if I click "update thickness according to size", it changes to 0.125mm.
+      Don't remember what the limits were in JLCPCB DFM tool, 0.125 may be enough, 0.15mm might be best?
   * warnings about Silk screen on vias
   * warnings about Through Hole pads being too close to SMT pads
     * apparently solder can wick up through a hole and end up shorting to the pad, I don't see this as realistic, I will hand solder the THT parts
